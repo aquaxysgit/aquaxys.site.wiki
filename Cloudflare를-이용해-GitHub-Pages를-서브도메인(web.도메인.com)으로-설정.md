@@ -96,8 +96,9 @@ jobs:
 ##### privacy.html
 ![image](https://github.com/user-attachments/assets/0fc8f5b2-76dc-40a6-9ce9-205c9a7cbce7)
 
+### 1.3 Pages 배포(deploy)
 
+![image](https://github.com/user-attachments/assets/1e85269f-b3af-461f-9ec8-558e15292642)
 
-
-
-
+[Settings] - [Pages] - [Deploy from a branch] - [main▼ | /(root)▼] - [Save]
+                     - [Custom domain] - [web.도메인.com] - [Save]
