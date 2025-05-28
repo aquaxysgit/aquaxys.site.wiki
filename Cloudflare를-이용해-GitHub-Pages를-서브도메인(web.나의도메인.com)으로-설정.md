@@ -4,7 +4,7 @@
 
 ### 1.1 리파지토리 생성
 
-![image](https://github.com/user-attachments/assets/209ba78b-f217-4dab-8af1-2ce30d63770f)
+![image](https://github.com/user-attachments/assets/742a6a35-2e87-4acd-b7b7-b632474416fc)
 
 ![image](https://github.com/user-attachments/assets/d3758633-e7a3-4bd9-a7ba-484ecc4d217a)
 
