@@ -14,6 +14,8 @@ Add a README file
 
 Create Repository
 
+
+
 ### 1.2 Pages 구성
 
 ![image](https://github.com/user-attachments/assets/06351133-d18c-4f40-9c76-ea5843071017)
@@ -96,6 +98,8 @@ jobs:
 ##### privacy.html
 ![image](https://github.com/user-attachments/assets/0fc8f5b2-76dc-40a6-9ce9-205c9a7cbce7)
 
+
+
 ### 1.3 Pages 배포(deploy)
 
 ![image](https://github.com/user-attachments/assets/1e85269f-b3af-461f-9ec8-558e15292642)
@@ -107,13 +111,10 @@ jobs:
 #### 배포한 Pages 주소
 ![image](https://github.com/user-attachments/assets/01bbd3b3-ed8e-4f57-9e63-403f55edd8e1)
 
-[Settings] - [GitHub Pages] - [Your site is live at http://***.github.io/***]
+[Settings] - [GitHub Pages] - [Your site is live at http://xxx.github.io/xxx]
 
 저장 후 index.html browse
 ![image](https://github.com/user-attachments/assets/c47109c5-e880-49d2-b589-7738cc37e1ab)
-
-![image](https://github.com/user-attachments/assets/d5344d5e-c6e9-459b-bd87-abd299249c93)
-
 
 
 
@@ -123,8 +124,20 @@ https://dash.cloudflare.com/
 
 ![image](https://github.com/user-attachments/assets/2c0c76eb-0dce-4984-8590-45905804224b)
 
-[DNS] - [레코드] - [레코드 추가] - [유형 : CNAME] - [이름 : web.도메인.com] - [대상 : 깃허브 페이지 주소]
+[DNS] - [레코드] - [레코드 추가] - [유형 : CNAME] - [이름 : web] - [대상 : 깃허브 페이지 주소 : xxx.github.io 까지만 입력]
                                                      ∴ web (원하는 서브도메인 이름 api, sub..)
+
+추가된 모습
+![image](https://github.com/user-attachments/assets/3fec959b-044f-489c-87af-1f79681a0c14)
+
+github pages에서 custom domain 부분 √ DNS check successful
+![image](https://github.com/user-attachments/assets/9921aebb-71a1-4ca9-9296-bfe11d6a2f04)
+
+서브 도메인 Pages 접속 결과
+![image](https://github.com/user-attachments/assets/b779997b-7a35-4a1a-9297-85a2a3475ae2)
+
+
+
 
 
 
