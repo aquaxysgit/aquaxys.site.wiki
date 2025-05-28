@@ -6,8 +6,6 @@
 
 ![image](https://github.com/user-attachments/assets/742a6a35-2e87-4acd-b7b7-b632474416fc)
 
-![image](https://github.com/user-attachments/assets/d3758633-e7a3-4bd9-a7ba-484ecc4d217a)
-
 이름 입력
 public 필수 (나중에 수정 가능)
 Add a README file
