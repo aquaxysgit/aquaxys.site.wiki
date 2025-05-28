@@ -14,14 +14,88 @@ Add a README file
 
 Create Repository
 
-#### 1.2 Pages 구성
+### 1.2 Pages 구성
 
 ![image](https://github.com/user-attachments/assets/06351133-d18c-4f40-9c76-ea5843071017)
 
-##### Create new file은 폴더를 만들 때 사용
+#### Create new file은 폴더를 만들 때 사용
 
 ![image](https://github.com/user-attachments/assets/8281f98a-1c85-43db-91ec-2e09c5308d6d)
 
 "abc/" 입력하면 폴더 생성 가능
+
 text 파일의 경우 "123.txt(html, json..)" 입력 후 텍스트 내용 입력
+
+Commit changes..
+
+#### upload files는 파일 올리기 편리
+
+![image](https://github.com/user-attachments/assets/dfb75f87-d94e-4078-b9f6-dac308e85f0a)
+
+파일을 선택하여 drag & drop 하면 파일리스트가 아래 생김
+
+Commit changes
+
+#### Pages 구성을 위한 필수 파일
+
+![image](https://github.com/user-attachments/assets/f703620f-8d92-4cc7-ab96-3025d554287d)
+
+.github/workflows/gh-pages.yml
+index.html
+privacy.html (Pages를 구성한 이유인 '개인정보처리방침' 페이지)
+
+##### .github/workflows/gh-pages.yml
+```
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v2
+        with:
+          path: ./  # index.html이 위치한 경로
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+```
+##### index.html
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>aquaxys.site</title>
+</head>
+<body>
+  <h1>aquaxys.site page</h1>
+</body>
+</html>
+```
+##### privacy.html
+![image](https://github.com/user-attachments/assets/0fc8f5b2-76dc-40a6-9ce9-205c9a7cbce7)
+
+
+
+
+
 
