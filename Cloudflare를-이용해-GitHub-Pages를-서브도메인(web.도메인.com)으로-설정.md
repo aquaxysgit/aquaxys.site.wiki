@@ -1,4 +1,4 @@
-# Cloudflare를 이용해 GitHub Pages를 서브도메인(web.나의도메인.com)으로 설정
+# Cloudflare를 이용해 GitHub Pages를 서브도메인(web.도메인.com)으로 설정
 
 ## 1. GitHub Pages 만들기
 
