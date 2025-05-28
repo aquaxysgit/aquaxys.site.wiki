@@ -7,8 +7,11 @@
 ![image](https://github.com/user-attachments/assets/742a6a35-2e87-4acd-b7b7-b632474416fc)
 
 이름 입력
+
 public 필수 (나중에 수정 가능)
+
 Add a README file
+
 Create Repository
 
 #### 1.2 Pages 구성
