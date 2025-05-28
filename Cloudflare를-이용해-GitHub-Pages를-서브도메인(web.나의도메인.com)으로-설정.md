@@ -41,7 +41,9 @@ Commit changes
 ![image](https://github.com/user-attachments/assets/f703620f-8d92-4cc7-ab96-3025d554287d)
 
 .github/workflows/gh-pages.yml
+
 index.html
+
 privacy.html (Pages를 구성한 이유인 '개인정보처리방침' 페이지)
 
 ##### .github/workflows/gh-pages.yml
