@@ -101,4 +101,31 @@ jobs:
 ![image](https://github.com/user-attachments/assets/1e85269f-b3af-461f-9ec8-558e15292642)
 
 [Settings] - [Pages] - [Deploy from a branch] - [main▼ | /(root)▼] - [Save]
+
                      - [Custom domain] - [web.도메인.com] - [Save]
+
+#### 배포한 Pages 주소
+![image](https://github.com/user-attachments/assets/01bbd3b3-ed8e-4f57-9e63-403f55edd8e1)
+
+[Settings] - [GitHub Pages] - [Your site is live at http://***.github.io/***]
+
+저장 후 index.html browse
+![image](https://github.com/user-attachments/assets/c47109c5-e880-49d2-b589-7738cc37e1ab)
+
+![image](https://github.com/user-attachments/assets/d5344d5e-c6e9-459b-bd87-abd299249c93)
+
+
+
+
+### 1.4 Cloudflare DNS 레코드 추가
+
+https://dash.cloudflare.com/
+
+![image](https://github.com/user-attachments/assets/2c0c76eb-0dce-4984-8590-45905804224b)
+
+[DNS] - [레코드] - [레코드 추가] - [유형 : CNAME] - [이름 : web.도메인.com] - [대상 : 깃허브 페이지 주소]
+                                                     ∴ web (원하는 서브도메인 이름 api, sub..)
+
+
+
+
